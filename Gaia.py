@@ -15,7 +15,7 @@ gaia_id = st.text_input("Enter GAIA ID", "")
 if gaia_id:
     st.subheader("Generated Links:")
 
-    base = "https://data.corp.google.com/sites/5606we5dkykz"
+    base = "https://data.corp.google.com/sites/56o6we5dkykz"
 
     links = {
         "Actor Annotations": f"{base}/actor_annotations/?f=gaia_id:eq:{gaia_id}",
