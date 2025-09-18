@@ -27,7 +27,7 @@ if gaia_id:
     for name, url in links.items():
         st.markdown(f"- [{name}]({url})")
 
-    # Copy-friendly raw URLs
-    st.subheader("Raw URLs:")
-    for url in links.values():
-        st.code(url, language="text")
+  #  # Copy-friendly raw URLs
+ #   st.subheader("Raw URLs:")
+    #for url in links.values():
+     #   st.code(url, language="text")
