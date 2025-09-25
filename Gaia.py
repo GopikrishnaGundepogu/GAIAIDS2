@@ -21,6 +21,7 @@ if gaia_id:
         "Actor Annotations": f"{base}/actor_annotations/?f=gaia_id:eq:{gaia_id}",
         "UGC Profile": f"{base}/ugc_profile/?f=GAIA_ID:eq:{gaia_id}",
         "GMB Profile": f"{base}/gmb_profile/?f=GAIA:eq:{gaia_id}",
+        "BB ADMIN": f"https://biztools.corp.google.com/local/business/admin/user/{gaia_id}"
     }
 
     # Display links as clickable
